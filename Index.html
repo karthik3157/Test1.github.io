@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karthik | BMSIT Student Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-container">
+      <div class="logo">Karthik</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#academics">Academics</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-content">
+      <h1>Hi, I'm Karthik</h1>
+      <p>Student at BMS Institute of Technology &amp; Management</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+          I am Karthik, an enthusiastic student specializing in Computer Science at BMSIT. I am passionate about technology, academic excellence, and continuous learning. I strive to apply my knowledge to real-world problems and participate actively in campus activities.
+        </p>
+      </div>
+    </section>
+
+    <section id="academics" class="section">
+      <div class="container">
+        <h2>Academics</h2>
+        <ul class="academics-list">
+          <li><strong>Course:</strong> B.E. Computer Science &amp; Engineering</li>
+          <li><strong>College:</strong> BMS Institute of Technology &amp; Management (BMSIT)</li>
+          <li><strong>Year:</strong> 2025</li>
+          <li><strong>Achievements:</strong> Dean’s List (2023, 2024), Coding Club Lead, Hackathon Finalist</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <h3>Smart Attendance System</h3>
+            <p>Developed an AI-based attendance system using facial recognition to automate and secure student attendance tracking.</p>
+          </div>
+          <div class="project-card">
+            <h3>Campus Chatbot</h3>
+            <p>Built a chatbot for campus information using Python and NLP, helping students with queries about courses and events.</p>
+          </div>
+          <div class="project-card">
+            <h3>Online Code Judge</h3>
+            <p>Collaborated on an online code judge platform for competitive programming events, supporting multiple languages.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:karthik@example.com">karthik@example.com</a></p>
+        <p>LinkedIn: <a href="https://linkedin.com/in/karthik3157" target="_blank">linkedin.com/in/karthik3157</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Karthik | BMSIT Student Portfolio</p>
+    </div>
+  </footer>
+
+  <script>
+    // Responsive Navbar Toggle
+    const navToggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    navToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('nav-open');
+      navToggle.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
